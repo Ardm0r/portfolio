@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Портфоліо — Буяненко Володимир</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 12px;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fbd9aa;
+      color: #000;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      min-height: 100vh;
+    }
+    header, main, footer {
+      background: #ffcc99;
+      border: 1px solid #333;
+      border-radius: 18px;
+    }
+    header { text-align: center; padding: 6px 12px; }
+    header h1 { margin: 0; font-size: 48px; text-transform: uppercase; }
+    main { flex: 1; padding: 30px 70px 60px; }
+    main h2 {
+      text-align: center;
+      font-size: 20px;
+      font-weight: normal;
+      text-transform: uppercase;
+      margin: 0 0 30px;
+    }
+    .content { display: flex; gap: 62px; align-items: stretch; }
+    .photo {
+      width: 300px;
+      height: 340px;
+      flex-shrink: 0;
+      background: #9c4f2b;
+      border: 1px solid #7a2f10;
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .info {
+      flex: 1;
+      background: #ce8e63;
+      border: 1px solid #b87449;
+      border-radius: 18px;
+      padding: 30px 38px;
+    }
+    .info p { margin: 0 0 26px; font-size: 22px; }
+    .info p:last-child { margin-bottom: 0; }
+    .info b { font-weight: bold; }
+    footer { text-align: center; padding: 26px 12px; font-size: 16px; }
+
+    @media (max-width: 800px) {
+      header h1 { font-size: 30px; }
+      main { padding: 20px; }
+      .content { flex-direction: column; gap: 24px; align-items: center; }
+      .photo { width: 100%; max-width: 300px; }
+      .info { width: 100%; padding: 20px; }
+      .info p { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Портфоліо</h1>
+  </header>
+
+  <main>
+    <h2>Моє життєве кредо — завжди вперед</h2>
+    <div class="content">
+      <div class="photo">
+        <img src="photo.png" alt="Фото: мухомор у лісі">
+      </div>
+      <div class="info">
+        <p><b>Ім'я та прізвище:</b> Буяненко Володимир</p>
+        <p><b>Дата народження:</b> 26.08.2010</p>
+        <p><b>Місце навчання:</b> Ніжинський ліцей</p>
+        <p><b>Сфери інтересів:</b> спати</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    2026 &copy; Buyanenkovolodymyrrrr
+  </footer>
+</body>
+</html>
